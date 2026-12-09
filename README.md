@@ -70,10 +70,8 @@
 
 **Abdullah Al-Habsi**
 Specialist Librarian · Library Systems & Information Technology
-Sultan Qaboos University — Oman
+B.Sc. Library and Information Science — Sultan Qaboos University, Oman
 
 ---
-
-*AI-assisted (Claude)*
 
 > Source code is private and available on request.
