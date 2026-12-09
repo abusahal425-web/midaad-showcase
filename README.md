@@ -74,6 +74,6 @@ Sultan Qaboos University — Oman
 
 ---
 
-*Developed with AI-assisted programming (Claude)*
+*AI-assisted (Claude)*
 
 > Source code is private and available on request.
